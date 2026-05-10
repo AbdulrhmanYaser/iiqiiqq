@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homework Tasks</title>
+    <style>
+        body {
+            font-family: "Times New Roman", Times, serif;
+            padding: 40px;
+        }
+
+        /* -----------------------
+           Task 1: Hover Effect
+           ----------------------- */
+        .task1-container {
+            margin-bottom: 80px;
+        }
+        .hover-link {
+            display: inline-block;
+            padding: 10px 20px;
+            border: 3px solid #338014;
+            background-color: #ffffff;
+            color: #000000;
+            text-decoration: none;
+            font-size: 26px;
+            transition: 0.3s;
+        }
+        
+        .hover-link:hover {
+            background-color: #338014;
+            color: #ffffff;
+        }
+
+        /* -----------------------
+           Task 2: Styled List
+           ----------------------- */
+        .task2-container {
+            background-color: #ffff00;
+            padding: 20px 0;
+            width: 80%;
+            max-width: 600px;
+            margin-bottom: 100px;
+        }
+        .styled-list {
+            list-style-type: square;
+            font-size: 22px;
+            margin: 0;
+            padding-left: 60px;
+        }
+        
+        .styled-list li::marker {
+            color: #d49a00; 
+        }
+
+        /* -----------------------
+           Task 3: Z-Index Image
+           ----------------------- */
+        .task3-container {
+            position: relative;
+            z-index: 1;
+        }
+        .task3-container h1 {
+            font-size: 36px;
+            margin-bottom: 15px;
+        }
+        .task3-container p {
+            font-size: 18px;
+        }
+        .background-image {
+            position: absolute;
+            top: -15px;
+            left: -10px;
+            width: 120px;
+            height: 180px;
+            z-index: -1;
+            background-color: #ffcc00;
+            content: url(felix-mittermeier-milky-way-2695569_1280.jpg);
+            object-fit: cover;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="task1-container">
+        <a href="#" class="hover-link">This is a link</a>
+    </div>
+
+    <div class="task2-container">
+        <ul class="styled-list">
+            <li>Coffee</li>
+            <li>Tea</li>
+            <li>Coca Cola</li>
+        </ul>
+    </div>
+
+    <div class="task3-container">
+        <img class="background-image" alt="Yellow Background Image">
+        <h1>This is a heading</h1>
+        <p>Because the image has a z-index of -1, it will be placed behind the text.</p>
+    </div>
+
+</body>
+</html>
